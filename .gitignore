@@ -1,0 +1,107 @@
+# ---------------------------------------------------------------
+# External repositories (cloned by scripts/fetch_dependencies.sh,
+# pinned in dependencies.txt)
+# ---------------------------------------------------------------
+baseline_algorithms/EGSM/
+baseline_algorithms/GSI/
+baseline_algorithms/OLD_GSI/
+baseline_algorithms/tdfs/
+baseline_algorithms/vf2lib/
+baseline_algorithms/vf3lib/
+baseline_algorithms/vf3-parallel/
+fastiso/
+vfgpu/
+vf_gpu_published/
+external_libray/
+# NVIDIA SDK material (ships with the CUDA Toolkit under /usr/local/cuda/extras)
+extras/
+
+# ---------------------------------------------------------------
+# Build / compilation artifacts
+# ---------------------------------------------------------------
+build/
+obj/
+objs/
+*.o
+*.obj
+*.a
+*.so
+*.so.*
+*.exe
+*.out
+*.bin
+*.i
+*.ii
+*.gpu
+*.ptx
+*.cubin
+*.fatbin
+*.cudafe*
+*.module_id
+*.reg.c
+*.stub.c
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+query_device
+baseline_algorithms/GRASS/GRASS
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+
+# ---------------------------------------------------------------
+# Runtime outputs, caches, dumps, data
+# ---------------------------------------------------------------
+core
+core.*
+*.log
+*.tmp
+*.bq
+tags
+typescript
+result.log/
+results/
+*.nsys-rep
+*.ncu-rep
+*.qdrep
+*.sqlite
+
+# Datasets / graph files / results (not versioned)
+dataset/
+database/
+Database/
+*.g
+*.data
+*.my
+*.query
+*.geu
+*.gfd
+*.gfu
+*.csv
+*.json
+!docker-files/devcontainer.json
+*.txt
+!dependencies.txt
+!CMakeLists.txt
+*.ini
+
+# Packages / binaries
+*.deb
+*.tar
+*.tar.gz
+*.zip
+
+# ---------------------------------------------------------------
+# Editors / OS
+# ---------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*~
+.~lock.*#
+.DS_Store

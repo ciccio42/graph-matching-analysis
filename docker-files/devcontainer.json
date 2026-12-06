@@ -1,0 +1,27 @@
+{
+    "name": "Graph Matching",
+    "privileged": false,
+    "remoteUser": "root",
+    "image": "graph_matching",
+    "workspaceFolder": "/graph-matching-analysis",
+    "workspaceMount": "source=${localWorkspaceFolder},target=/graph-matching-analysis,type=bind",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-python.vscode-pylance",
+                "ms-python.python",
+                "mhutchie.git-graph",
+                "oderwat.indent-rainbow",
+                "mintlify.document",
+                "tal7aouy.rainbow-bracket",
+                "mechatroner.rainbow-csv",
+                "ms-vscode.cmake-tools"
+            ]
+        }
+    },
+    "runArgs": [
+        "--net=host",
+        "--runtime=nvidia"
+    ],
+    "mounts": []
+}
