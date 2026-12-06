@@ -81,7 +81,7 @@ t_tdfs() {
 # GSI is used through its Python wrapper (pybind11); pybind11 and networkx are installed in /tmp
 t_gsi() { run_in "$IMG_VFGPU" gsi '
     pip3 install -q --target /tmp/py pybind11 networkx && export PYTHONPATH=/tmp/py
-    cd baseline_algorithms/GSI/GSI_cpp && rm -rf objs isomorphism*.so
+    cd baseline_algorithms/GSI/GSI_cpp && rm -f objs/*.o isomorphism*.so
     make "isomorphism$(python3-config --extension-suffix)" CUDA_PATH=/usr/local/cuda GPU_ARCHITECTURE=sm_'"$GPU_ARCH"'
     cd /graph-matching-analysis && python3 tests/gsi_test.py '"$D"'/query.gsi '"$D"'/target.gsi'; }
 
