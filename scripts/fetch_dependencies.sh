@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Clone every external repository listed in dependencies.txt at its pinned revision.
+# Clone every external repository listed in dependencies.txt on its branch
+# (an existing clone is left as it is).
 # Usage: scripts/fetch_dependencies.sh [name-filter]
 #   e.g. scripts/fetch_dependencies.sh vf3lib   # fetch only matching entries
 set -euo pipefail
@@ -13,11 +14,10 @@ while read -r path url ref; do
 
     dest="${ROOT}/${path}"
     echo ">>> ${path} (${ref})"
-    if [[ ! -d "${dest}/.git" ]]; then
-        mkdir -p "$(dirname "${dest}")"
-        git clone "${url}" "${dest}"
-    else
-        git -C "${dest}" fetch --all --tags
+    if [[ -d "${dest}/.git" ]]; then
+        echo "    already present, skipped"
+        continue
     fi
-    git -C "${dest}" -c advice.detachedHead=false checkout "${ref}"
+    mkdir -p "$(dirname "${dest}")"
+    git clone --branch "${ref}" "${url}" "${dest}"
 done < "${ROOT}/dependencies.txt"

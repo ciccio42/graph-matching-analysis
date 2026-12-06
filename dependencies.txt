@@ -1,14 +1,13 @@
 # External repositories required by this project.
 # They are NOT versioned here (see .gitignore): run scripts/fetch_dependencies.sh to clone them.
-# Format: <local path> <git url> <commit|tag|branch>
-baseline_algorithms/EGSM          https://github.com/ciccio42/EGSM.git            91cb9863ef7642c2ce9e290bc85c5fb05e045edf
-baseline_algorithms/GSI           https://github.com/ciccio42/GSI.git             75216a94ef40093f7aebe5ea2caa5f3142c7394a
-baseline_algorithms/OLD_GSI       https://github.com/ciccio42/GSI.git             9c9071ebdc2bda88b63c2b8afcc2223f45d282ef
-baseline_algorithms/tdfs          https://github.com/ciccio42/tdfs.git            9f50255dc0bb7cf20f3753873b838bb400ddd086
-baseline_algorithms/vf2lib        https://github.com/MiviaLab/vf2lib.git          6d197266d2d2be33719df52523dbff7ec20b48c5
-baseline_algorithms/vf3lib        https://github.com/MiviaLab/vf3lib.git          ce50d79ad19611af3197043fff36d52ca8a7a5bd
-baseline_algorithms/vf3-parallel  https://github.com/MiviaLab/vf3-parallel.git    35d705728e6f620dcf84580eb3042c26fcebcae8
-fastiso                           https://gitlab.info.uqam.ca/cbe/fastiso.git     0b0b69959264dae220483ddba18d8f113e928c33
-vfgpu                             https://github.com/vincarlet/vfgpu.git          0f66b325227355bbff9a1e735763d2561e8b47a7
-vf_gpu_published/VF-GPU           https://github.com/MiviaLab/VF-GPU.git          e5ed99edbd023eed61518421a492586287bc3377
-external_libray/cub-1.8.0         https://github.com/NVIDIA/cub.git               1.8.0
+# Description of each dependency: docs/dependencies.md
+# Format: <local path> <git url> <branch>
+baseline_algorithms/EGSM          https://github.com/ciccio42/EGSM.git            main
+baseline_algorithms/GSI           https://github.com/ciccio42/GSI.git             master
+baseline_algorithms/tdfs          https://github.com/ciccio42/tdfs.git            main
+baseline_algorithms/vf2lib        https://github.com/MiviaLab/vf2lib.git          master
+baseline_algorithms/vf3lib        https://github.com/MiviaLab/vf3lib.git          master
+baseline_algorithms/vf3-parallel  https://github.com/MiviaLab/vf3-parallel.git    master
+fastiso                           https://gitlab.info.uqam.ca/cbe/fastiso.git     FASTiso
+vfgpu                             https://github.com/vincarlet/vfgpu.git          valgrind_debug
+vf_gpu_published/VF-GPU           https://github.com/MiviaLab/VF-GPU.git          main

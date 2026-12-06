@@ -1,0 +1,4 @@
+query: 5 nodes, 4 edges; target: 24 nodes, 48 edges
+monomorphisms (edge-induced): 280
+node-induced isomorphisms: 94
+ignoring labels: 3842 monomorphisms, 1562 node-induced

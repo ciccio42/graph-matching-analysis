@@ -4,7 +4,6 @@
 # ---------------------------------------------------------------
 baseline_algorithms/EGSM/
 baseline_algorithms/GSI/
-baseline_algorithms/OLD_GSI/
 baseline_algorithms/tdfs/
 baseline_algorithms/vf2lib/
 baseline_algorithms/vf3lib/
@@ -12,6 +11,8 @@ baseline_algorithms/vf3-parallel/
 fastiso/
 vfgpu/
 vf_gpu_published/
+# Old copies not used anymore
+baseline_algorithms/OLD_GSI/
 external_libray/
 # NVIDIA SDK material (ships with the CUDA Toolkit under /usr/local/cuda/extras)
 extras/
@@ -105,3 +106,10 @@ Database/
 *~
 .~lock.*#
 .DS_Store
+
+# ---------------------------------------------------------------
+# Tests: keep the test data, ignore the logs
+# ---------------------------------------------------------------
+tests/logs/
+!tests/data/
+!tests/data/*
