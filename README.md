@@ -20,6 +20,8 @@ are **external dependencies**: they are described in
 | `tests/` | Test graphs in every input format and the script that tests all the algorithms |
 | `results/` | Benchmark results, one folder per algorithm (`json/`, `logs/`, `plots/`): see [results/README.md](results/README.md) |
 | `docs/dependencies.md` | External algorithms: repositories, Docker images, build and run commands |
+| `scripts/<ALGO>/` | Scripts that run the benchmarks and produce `results/<ALGO>` (VF3, EGSM, VF-GPU, GSI) |
+| `scripts/analysis/` | Notebooks and scripts that analyse the results and draw the figures |
 | `dependencies.txt`, `scripts/fetch_dependencies.sh` | List of the external repositories and script that clones them |
 
 ## 1. Clone and fetch the dependencies
@@ -120,11 +122,29 @@ python delete_last_line.py --query_path <output_query_dir>
 
 ## 6. Benchmark results
 
-The benchmark scripts of the algorithms (`run_test.py` in `baseline_algorithms/vf3lib/scripts`,
-`baseline_algorithms/EGSM/scripts`, `vfgpu/scripts`) write their results to
-`results/<ALGO>/json` and their logs to `results/<ALGO>/logs`; the analysis notebooks and
-scripts in `vfgpu/scripts` read from there and save the figures in `results/VF-GPU/plots`.
-Set `GMA_RESULTS_DIR` to write somewhere else. Details: [results/README.md](results/README.md).
+The scripts that produce the results are in `scripts/`, run inside the container of
+the algorithm (repository mounted on `/graph-matching-analysis`, datasets on `/dataset`):
+
+| Folder | Benchmark | Launcher (edit dataset, query size, … inside) | Container |
+|--------|-----------|-----------------------------------------------|-----------|
+| `scripts/VF3` | VF3, VF3-Light, VF3-parallel (`run_test.py`) | `run_test.sh`, `run_test_p.sh`, `run_test_enron.sh` | `graph_matching` |
+| `scripts/EGSM` | EGSM (`run_test.py`, `run_test_original_egsm_graphs.py`) | `run_test.sh`, `run_test_original_egsm_graphs.sh` | `egsm` |
+| `scripts/VF-GPU` | VF-GPU (`run_test.py`, `run_test_egsm_graphs.py`) | `run_test.sh`, `run_test_enron.sh`, `run_test_egsm_graphs.sh` | `vfgpu_ssh` |
+| `scripts/GSI` | GSI, old version (`run_test.py`): needs `GSI.exe` of OLD_GSI (`--bin_path`) | `run_test.sh`, `run_test_no_filter.sh` | `gsi_image` |
+
+```bash
+bash scripts/VF3/run_test.sh             # the launchers move to their own folder first
+```
+
+Each run writes `results/<ALGO>/json/<dataset>/<configuration>.json` and its logs in
+`results/<ALGO>/logs`; with `--resume=1 --resume_file=<json>` an interrupted run continues.
+Set `GMA_RESULTS_DIR` to write somewhere else.
+
+`scripts/analysis` contains the notebooks and scripts that read `results/*/json` and save
+the figures in `results/VF-GPU/plots` (`get_results.ipynb`: coverage, running times and
+speed-ups of VF3, VF-GPU, EGSM and GSI; `analyze_results_w.py/.ipynb`: effect of the
+parameter W of VF-GPU; `vfgpu_vs_vf.ipynb`; `compute_graph_stats.py`).
+Details: [results/README.md](results/README.md).
 
 ```bash
 python baseline_algorithms/cnt_results.py

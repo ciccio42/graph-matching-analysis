@@ -76,20 +76,22 @@ Notes:
 
 ## Results
 
-The benchmark and analysis scripts of the dependencies have been changed to use the
-`results/` folder of this repository instead of their own `scripts/` folders:
+The scripts that run the benchmarks and analyse the results are not in the
+dependencies any more: they have been moved to `scripts/` of this repository
+(see the README) and write to `results/`:
 
-| Script | Writes / reads |
-|--------|----------------|
-| `baseline_algorithms/vf3lib/scripts/run_test.py` | `results/VF3/json/<dataset>`, `results/VF3/logs` |
-| `baseline_algorithms/EGSM/scripts/run_test.py`, `run_test_original_egsm_graphs.py` | `results/EGSM/json/<dataset>`, `results/EGSM/logs` |
-| `vfgpu/scripts/run_test.py` (and the same file in `vf_gpu_published/VF-GPU`) | `results/VF-GPU/json/<dataset>`, `results/VF-GPU/logs` |
-| `vfgpu/scripts/get_results.ipynb`, `analyze_results_w.py`, `analyze_results_w.ipynb`, `vfgpu_vs_vf.ipynb` | read `results/*/json`, save figures in `results/VF-GPU/plots` |
-| `baseline_algorithms/cnt_results.py` (this repository) | reads `results/VF3/json/web_Google` |
+| Script (this repository) | Previous location | Writes / reads |
+|--------------------------|-------------------|----------------|
+| `scripts/VF3/*` | `baseline_algorithms/vf3lib/scripts/` | `results/VF3/json/<dataset>`, `results/VF3/logs` |
+| `scripts/EGSM/*` | `baseline_algorithms/EGSM/scripts/` | `results/EGSM/json/<dataset>`, `results/EGSM/logs` |
+| `scripts/VF-GPU/*` | `vfgpu/scripts/` (also in `vf_gpu_published/VF-GPU/scripts/`), `vfgpu/scripts/egsm_graphs_test/` | `results/VF-GPU/json/<dataset>`, `results/VF-GPU/logs` |
+| `scripts/GSI/*` | copied from `OLD_GSI/python_scripts/` | `results/GSI/json/<dataset>`, `results/GSI/logs` |
+| `scripts/analysis/*` | `vfgpu/scripts/` | read `results/*/json`, save figures in `results/VF-GPU/plots` |
 
-The folder can be changed with the environment variable `GMA_RESULTS_DIR` (scripts) or
-`GMA_ROOT` (notebooks). These are local changes to the dependencies: commit them in
-their repositories to keep them.
+The tools that generate or convert the input graphs (`vfgpu/scripts/graph_generation.py`,
+`graphs_generation.ipynb`, `convert_*.py`, `*/conversion_scripts`) stay in the dependencies.
+The removal of the moved files is a local change of the dependencies (`vf3lib`, `EGSM`,
+`vfgpu`, `VF-GPU`): commit it in their repositories to keep it.
 
 ## Input formats
 

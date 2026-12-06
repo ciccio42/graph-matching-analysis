@@ -14,12 +14,12 @@ the original `scripts/` folders (usually the dataset name, e.g. `json/DBLP`, `js
 
 | Folder | Algorithm | Produced by | Original location |
 |--------|-----------|-------------|-------------------|
-| `VF3/` | VF3, VF3-Light, VF3-parallel | `baseline_algorithms/vf3lib/scripts/run_test.py` | `baseline_algorithms/vf3lib/scripts/` |
-| `EGSM/` | EGSM | `baseline_algorithms/EGSM/scripts/run_test.py`, `run_test_original_egsm_graphs.py` | `baseline_algorithms/EGSM/scripts/`, `baseline_algorithms/EGSM/bash/` |
-| `VF-GPU/` | VF-GPU | `vfgpu/scripts/run_test.py` (results); `get_results.ipynb`, `analyze_results_w.py/.ipynb` (plots, speed-ups, comparisons with VF3, EGSM and GSI) | `vfgpu/scripts/`, `vfgpu/bash/`, `vfgpu/logs/` |
-| `GSI/` | GSI | `python_scripts/run_test.py` of the old GSI version (OLD_GSI) | copied from `OLD_GSI/python_scripts/` (core dumps excluded) |
+| `VF3/` | VF3, VF3-Light, VF3-parallel | `scripts/VF3/run_test.py` | `baseline_algorithms/vf3lib/scripts/` |
+| `EGSM/` | EGSM | `scripts/EGSM/run_test.py`, `run_test_original_egsm_graphs.py` | `baseline_algorithms/EGSM/scripts/`, `baseline_algorithms/EGSM/bash/` |
+| `VF-GPU/` | VF-GPU | `scripts/VF-GPU/run_test.py`, `run_test_egsm_graphs.py` (results); `scripts/analysis/*` (plots, speed-ups, comparisons with VF3, EGSM and GSI) | `vfgpu/scripts/`, `vfgpu/bash/`, `vfgpu/logs/` |
+| `GSI/` | GSI | `scripts/GSI/run_test.py` (old GSI version, OLD_GSI) | copied from `OLD_GSI/python_scripts/` (core dumps excluded) |
 
-The scripts write new results here automatically: the folder is computed from the
-script location, or taken from the environment variable `GMA_RESULTS_DIR`
+The scripts in `scripts/` write new results here automatically: the folder is computed
+from the script location, or taken from the environment variable `GMA_RESULTS_DIR`
 (e.g. `GMA_RESULTS_DIR=/tmp/vf3 python3 run_test.py ...`). Inside the containers it is
 `/graph-matching-analysis/results/<ALGO>`.
