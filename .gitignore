@@ -66,7 +66,6 @@ core.*
 tags
 typescript
 result.log/
-results/
 *.nsys-rep
 *.ncu-rep
 *.qdrep
@@ -113,3 +112,9 @@ Database/
 tests/logs/
 !tests/data/
 !tests/data/*
+
+# ---------------------------------------------------------------
+# Benchmark results (versioned): results/<ALGO>/{json,logs,plots}
+# ---------------------------------------------------------------
+!results/
+!results/**

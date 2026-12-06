@@ -1,0 +1,626 @@
+{
+    "16": {
+        "0": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "1": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "2": {
+            "16": {
+                "success": 1,
+                "num_sol": 2451191874,
+                "first_solution_time": 586.475,
+                "running_time": 586.475
+            }
+        },
+        "3": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "4": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "5": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "6": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "7": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "8": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "9": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "10": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "11": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "12": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "13": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "14": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "15": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "16": {
+            "16": {
+                "success": 1,
+                "num_sol": 4277023061,
+                "first_solution_time": 2834.35,
+                "running_time": 2834.35
+            }
+        },
+        "17": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "18": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "19": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "20": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "21": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "22": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "23": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "24": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "25": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "26": {
+            "16": {
+                "success": 1,
+                "num_sol": 3689855126,
+                "first_solution_time": 875.702,
+                "running_time": 875.702
+            }
+        },
+        "27": {
+            "16": {
+                "success": 1,
+                "num_sol": 665761428,
+                "first_solution_time": 196.908,
+                "running_time": 196.908
+            }
+        },
+        "28": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "29": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "30": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "31": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "32": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "33": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "34": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "35": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "36": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "37": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "38": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "39": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "40": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "41": {
+            "16": {
+                "success": 1,
+                "num_sol": 181756551,
+                "first_solution_time": 862.98,
+                "running_time": 862.98
+            }
+        },
+        "42": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "43": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "44": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "45": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "46": {
+            "16": {
+                "success": 1,
+                "num_sol": 137430648,
+                "first_solution_time": 27.9141,
+                "running_time": 27.9141
+            }
+        },
+        "47": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "48": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "49": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "50": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "51": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "52": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "53": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "54": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "55": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "56": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "57": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "58": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "59": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "60": {
+            "16": {
+                "success": 1,
+                "num_sol": 2055988769,
+                "first_solution_time": 294.817,
+                "running_time": 294.817
+            }
+        },
+        "61": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "62": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "63": {
+            "16": {
+                "success": 1,
+                "num_sol": 3187886002,
+                "first_solution_time": 1005.99,
+                "running_time": 1005.99
+            }
+        },
+        "64": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "65": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "66": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "67": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "68": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "69": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "70": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "71": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "72": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "73": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "74": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "75": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "76": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "77": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "78": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "79": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "80": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "81": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "82": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "83": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "84": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "85": {
+            "16": {
+                "success": 1,
+                "num_sol": 3223105670,
+                "first_solution_time": 488.637,
+                "running_time": 488.637
+            }
+        },
+        "86": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "87": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "88": {
+            "16": {
+                "success": 1,
+                "num_sol": 2262371069,
+                "first_solution_time": 1157.34,
+                "running_time": 1157.34
+            }
+        },
+        "89": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "90": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "91": {
+            "16": {
+                "success": 1,
+                "num_sol": 4076980796,
+                "first_solution_time": 2271.88,
+                "running_time": 2271.88
+            }
+        },
+        "92": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "93": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "94": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "95": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "96": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "97": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "98": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        },
+        "99": {
+            "16": {
+                "success": 0,
+                "error_info": "Timeout"
+            }
+        }
+    }
+}

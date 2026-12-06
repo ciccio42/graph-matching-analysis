@@ -1,7 +1,8 @@
 import json
 import glob
+import os
 
-JSON_FOLDER = "/graph-matching-analysis/baseline_algorithms/vf3lib/scripts/web_Google"
+JSON_FOLDER = os.path.join(os.path.dirname(os.path.realpath(__file__)), "..", "results", "VF3", "json", "web_Google")
 
 if  __name__ == "__main__":
     

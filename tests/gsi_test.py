@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Run GSI (Python wrapper of baseline_algorithms/GSI) on a query/data pair in GSI format.
-Usage: python3 tests/gsi_test.py <query.gsi> <data.gsi>"""
+Usage: python3 tests/gsi_test.py <query.gsi> <data.gsi>
+(GSI_DIR: folder with GSI.py and the built GSI_cpp, default baseline_algorithms/GSI)"""
 import os
 import sys
 
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "baseline_algorithms", "GSI"))
+sys.path.insert(0, os.environ.get(
+    "GSI_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "baseline_algorithms", "GSI")))
 from GSI import initGPU, createGraph, findIsomorphism  # noqa: E402
 
 

@@ -1,0 +1,10 @@
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/DBLP/16/node_induced/label_16/connected_query_99_16.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/DBLP/data_16.grf
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 4 2 1 3 0 13 15 12 5 8 9 10 6 14 7 11 

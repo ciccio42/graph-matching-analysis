@@ -1,0 +1,5 @@
+Query: connected_query_2.sub.grf - Target string: data.grf
+cannot find vertex in adjacent list!
+
+######################################
+

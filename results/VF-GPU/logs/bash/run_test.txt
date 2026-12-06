@@ -1,0 +1,1 @@
+./run_test.sh: 8: Syntax error: "(" unexpected

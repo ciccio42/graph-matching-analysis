@@ -1,0 +1,2865 @@
+Data graph path: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Found 200 query files for query size 12
+Running VF3-GPU on dataset=dblp, label=label_16, query_size=12
+Results file: /graph-matching-analysis/vfgpu/scripts/egsm_graphs_test/dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12.json
+Algorithm args: ['20971520', '1', '0']
+	Query: Size 12 - Index 0 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_0
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_0 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_0
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 5 3 4 0 6 1 2 9 11 10 7 8 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 541275 ms
+Running Time: 541.275
+Total Split Count Exceeded: 12417
+Split Count Exceeded: 12417
+Total Number of Solution: 17008114
+Number of Solutions: 17008114
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 0 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_0.sub.grf already tested
+	Query: Size 12 - Index 1 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_1
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_1 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_1
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2818.06 ms
+
+Sorting Nodes
+Pattern order: 6 7 8 11 4 3 1 0 5 2 9 10 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 175128 ms
+Running Time: 175.128
+Total Split Count Exceeded: 4125
+Split Count Exceeded: 4125
+Total Number of Solution: 252891633
+Number of Solutions: 252891633
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 1 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_1.sub.grf already tested
+	Query: Size 12 - Index 2 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_2
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_2 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_2
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2804.97 ms
+
+Sorting Nodes
+Pattern order: 9 2 3 7 6 5 8 1 10 4 11 0 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 106111 ms
+Running Time: 106.111
+Total Split Count Exceeded: 2351
+Split Count Exceeded: 2351
+Total Number of Solution: 3230474704
+Number of Solutions: 3230474704
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 2 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_2.sub.grf already tested
+	Query: Size 12 - Index 3 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_3.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_3.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_3.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2823.32 ms
+
+Sorting Nodes
+Pattern order: 4 1 8 10 9 5 11 2 0 3 7 6 
+Sorting time: 1.39411 ms
+Compute Pattern Nodes Predecessor: 1.39411 ms
+Total Matching Time: 509393 ms
+Running Time: 509.393
+Total Split Count Exceeded: 11240
+Split Count Exceeded: 11240
+Total Number of Solution: 356805032
+Number of Solutions: 356805032
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 3 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_3 already tested
+	Query: Size 12 - Index 4 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_4
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_4 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_4
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2766.56 ms
+
+Sorting Nodes
+Pattern order: 2 4 1 5 9 8 7 3 0 10 11 6 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 298304 ms
+Running Time: 298.304
+Total Split Count Exceeded: 7366
+Split Count Exceeded: 7366
+Total Number of Solution: 4178151346
+Number of Solutions: 4178151346
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 4 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_4.sub.grf already tested
+	Query: Size 12 - Index 5 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_5.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_5.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_5.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2672.29 ms
+
+Sorting Nodes
+Pattern order: 3 2 6 7 1 5 4 8 9 11 0 10 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 1.6007e+06 ms
+Running Time: 1600.7
+Total Split Count Exceeded: 38388
+Split Count Exceeded: 38388
+Total Number of Solution: 2090157510
+Number of Solutions: 2090157510
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 5 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_5 already tested
+	Query: Size 12 - Index 6 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_6.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_6.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_6.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 2 3 9 6 10 11 1 0 4 5 7 8 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 224024 ms
+Running Time: 224.024
+Total Split Count Exceeded: 4597
+Split Count Exceeded: 4597
+Total Number of Solution: 159603600
+Number of Solutions: 159603600
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 6 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_6 already tested
+	Query: Size 12 - Index 7 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_7.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_7.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Timeout
+Terminating process
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 7 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_7 already tested
+	Query: Size 12 - Index 8 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_8
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_8 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_8
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2751.16 ms
+
+Sorting Nodes
+Pattern order: 1 2 3 9 11 5 6 7 10 0 8 4 
+Sorting time: 1.22154 ms
+Compute Pattern Nodes Predecessor: 1.22154 ms
+Total Matching Time: 582898 ms
+Running Time: 582.898
+Total Split Count Exceeded: 12853
+Split Count Exceeded: 12853
+Total Number of Solution: 3942631070
+Number of Solutions: 3942631070
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 8 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_8.sub.grf already tested
+	Query: Size 12 - Index 9 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_9
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_9 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_9
+Loading Graph Undirected: 1
+Pattern Loading Time: 7.25024 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 7.25024 ms
+
+Sorting Nodes
+Pattern order: 6 3 5 10 1 9 2 0 4 11 8 7 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 2.87233e+06 ms
+Running Time: 2872.33
+Total Split Count Exceeded: 49945
+Split Count Exceeded: 49945
+Total Number of Solution: 1036466699
+Number of Solutions: 1036466699
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 9 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_9.sub.grf already tested
+	Query: Size 12 - Index 10 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_10
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_10 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_10
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 3 10 1 2 0 7 11 5 4 6 8 9 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 152195 ms
+Running Time: 152.195
+Total Split Count Exceeded: 3285
+Split Count Exceeded: 3285
+Total Number of Solution: 1843608886
+Number of Solutions: 1843608886
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 10 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_10.sub.grf already tested
+	Query: Size 12 - Index 11 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_11.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_11.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_11.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2852.66 ms
+
+Sorting Nodes
+Pattern order: 3 1 2 6 9 7 8 0 5 4 10 11 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 551512 ms
+Running Time: 551.512
+Total Split Count Exceeded: 10684
+Split Count Exceeded: 10684
+Total Number of Solution: 3633192966
+Number of Solutions: 3633192966
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 11 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_11 already tested
+	Query: Size 12 - Index 12 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_12
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_12 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_12
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2821.04 ms
+
+Sorting Nodes
+Pattern order: 11 10 5 3 7 2 1 4 0 6 8 9 
+Sorting time: 1.4697 ms
+Compute Pattern Nodes Predecessor: 1.4697 ms
+Total Matching Time: 684385 ms
+Running Time: 684.385
+Total Split Count Exceeded: 15727
+Split Count Exceeded: 15727
+Total Number of Solution: 229086514
+Number of Solutions: 229086514
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 12 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_12.sub.grf already tested
+	Query: Size 12 - Index 13 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_13.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_13.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_13.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 7.98301 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2714.82 ms
+
+Sorting Nodes
+Pattern order: 0 1 7 2 6 4 9 11 8 10 3 5 
+Sorting time: 1.03978 ms
+Compute Pattern Nodes Predecessor: 1.03978 ms
+Total Matching Time: 2.77564e+06 ms
+Running Time: 2775.64
+Total Split Count Exceeded: 57818
+Split Count Exceeded: 57818
+Total Number of Solution: 4121013802
+Number of Solutions: 4121013802
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 13 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_13 already tested
+	Query: Size 12 - Index 14 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_14.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_14.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_14.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 0 2 1 7 5 3 4 9 10 11 6 8 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 180340 ms
+Running Time: 180.34
+Total Split Count Exceeded: 3709
+Split Count Exceeded: 3709
+Total Number of Solution: 1521384023
+Number of Solutions: 1521384023
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 14 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_14 already tested
+	Query: Size 12 - Index 15 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_15.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_15.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_15.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 3 1 0 6 5 2 7 4 8 9 11 10 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 1.73374e+06 ms
+Running Time: 1733.74
+Total Split Count Exceeded: 35670
+Split Count Exceeded: 35670
+Total Number of Solution: 1929655897
+Number of Solutions: 1929655897
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 15 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_15 already tested
+	Query: Size 12 - Index 16 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_16
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_16 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_16
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 4 5 8 1 2 3 6 9 0 10 11 7 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 156467 ms
+Running Time: 156.467
+Total Split Count Exceeded: 3521
+Split Count Exceeded: 3521
+Total Number of Solution: 3853381401
+Number of Solutions: 3853381401
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 16 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_16.sub.grf already tested
+	Query: Size 12 - Index 17 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_17.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_17.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_17.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 1 5 2 4 10 8 9 3 7 0 6 11 
+Sorting time: 1.22266 ms
+Compute Pattern Nodes Predecessor: 1.22266 ms
+Total Matching Time: 372953 ms
+Running Time: 372.953
+Total Split Count Exceeded: 6352
+Split Count Exceeded: 6352
+Total Number of Solution: 3766164768
+Number of Solutions: 3766164768
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 17 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_17 already tested
+	Query: Size 12 - Index 18 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_18
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_18 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_18
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 1 5 10 6 11 3 4 7 2 9 0 8 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 93927.3 ms
+Running Time: 93.9273
+Total Split Count Exceeded: 1652
+Split Count Exceeded: 1652
+Total Number of Solution: 1946657280
+Number of Solutions: 1946657280
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 18 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_18.sub.grf already tested
+	Query: Size 12 - Index 19 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_19
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_19 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_19
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2719.1 ms
+
+Sorting Nodes
+Pattern order: 11 6 5 8 7 4 0 1 9 2 3 10 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 468885 ms
+Running Time: 468.885
+Total Split Count Exceeded: 11396
+Split Count Exceeded: 11396
+Total Number of Solution: 1093969188
+Number of Solutions: 1093969188
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 19 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_19.sub.grf already tested
+	Query: Size 12 - Index 20 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_20.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_20.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_20.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 0 4 8 7 1 9 10 2 3 6 5 11 
+Sorting time: 1.40957 ms
+Compute Pattern Nodes Predecessor: 1.40957 ms
+Total Matching Time: 494419 ms
+Running Time: 494.419
+Total Split Count Exceeded: 11530
+Split Count Exceeded: 11530
+Total Number of Solution: 533353112
+Number of Solutions: 533353112
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 20 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_20 already tested
+	Query: Size 12 - Index 21 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_21
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_21 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Timeout
+Terminating process
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 21 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_21.sub.grf already tested
+	Query: Size 12 - Index 22 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_22.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_22.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_22.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2779.31 ms
+
+Sorting Nodes
+Pattern order: 4 0 6 1 2 3 10 5 8 9 11 7 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 459751 ms
+Running Time: 459.751
+Total Split Count Exceeded: 7984
+Split Count Exceeded: 7984
+Total Number of Solution: 3532925841
+Number of Solutions: 3532925841
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 22 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_22 already tested
+	Query: Size 12 - Index 23 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_23.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_23.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_23.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 4 1 3 8 11 2 7 5 9 6 0 10 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 1.75786e+06 ms
+Running Time: 1757.86
+Total Split Count Exceeded: 30870
+Split Count Exceeded: 30870
+Total Number of Solution: 4023573203
+Number of Solutions: 4023573203
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 23 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_23 already tested
+	Query: Size 12 - Index 24 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_24.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_24.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_24.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 7 0 4 6 2 1 5 8 9 11 10 3 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 56316.4 ms
+Running Time: 56.3164
+Total Split Count Exceeded: 1295
+Split Count Exceeded: 1295
+Total Number of Solution: 1327580200
+Number of Solutions: 1327580200
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 24 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_24 already tested
+	Query: Size 12 - Index 25 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_25.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_25.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_25.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2777.34 ms
+
+Sorting Nodes
+Pattern order: 2 4 10 8 6 0 1 11 3 7 9 5 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 1.12777e+06 ms
+Running Time: 1127.77
+Total Split Count Exceeded: 23914
+Split Count Exceeded: 23914
+Total Number of Solution: 935506971
+Number of Solutions: 935506971
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 25 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_25 already tested
+	Query: Size 12 - Index 26 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_26
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_26 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_26
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2720.34 ms
+
+Sorting Nodes
+Pattern order: 2 4 5 0 1 3 7 9 6 8 11 10 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 873450 ms
+Running Time: 873.45
+Total Split Count Exceeded: 17613
+Split Count Exceeded: 17613
+Total Number of Solution: 1079848486
+Number of Solutions: 1079848486
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 26 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_26.sub.grf already tested
+	Query: Size 12 - Index 27 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_27.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_27.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_27.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 3 0 2 4 9 1 8 10 5 6 11 7 
+Sorting time: 1.5127 ms
+Compute Pattern Nodes Predecessor: 1.5127 ms
+Total Matching Time: 1.80875e+06 ms
+Running Time: 1808.75
+Total Split Count Exceeded: 31568
+Split Count Exceeded: 31568
+Total Number of Solution: 2405984791
+Number of Solutions: 2405984791
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 27 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_27 already tested
+	Query: Size 12 - Index 28 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_28
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_28 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_28
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 10 0 4 11 7 2 1 6 3 5 9 8 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 20813.3 ms
+Running Time: 20.813299999999998
+Total Split Count Exceeded: 410
+Split Count Exceeded: 410
+Total Number of Solution: 846135930
+Number of Solutions: 846135930
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 28 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_28.sub.grf already tested
+	Query: Size 12 - Index 29 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_29
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_29 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_29
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2814.81 ms
+
+Sorting Nodes
+Pattern order: 7 0 9 1 10 6 3 4 5 8 2 11 
+Sorting time: 1.85155 ms
+Compute Pattern Nodes Predecessor: 1.85155 ms
+Total Matching Time: 1.74027e+06 ms
+Running Time: 1740.27
+Total Split Count Exceeded: 30782
+Split Count Exceeded: 30782
+Total Number of Solution: 2675527097
+Number of Solutions: 2675527097
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 29 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_29.sub.grf already tested
+	Query: Size 12 - Index 30 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_30.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_30.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_30.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2742.06 ms
+
+Sorting Nodes
+Pattern order: 4 3 5 11 2 7 6 8 10 0 9 1 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 1.42607e+06 ms
+Running Time: 1426.07
+Total Split Count Exceeded: 33077
+Split Count Exceeded: 33077
+Total Number of Solution: 3999572554
+Number of Solutions: 3999572554
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 30 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_30 already tested
+	Query: Size 12 - Index 31 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_31
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_31 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Timeout
+Terminating process
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 31 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_31.sub.grf already tested
+	Query: Size 12 - Index 32 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_32
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_32 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Timeout
+Terminating process
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 32 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_32.sub.grf already tested
+	Query: Size 12 - Index 33 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_33
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_33 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Timeout
+Terminating process
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 33 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_33.sub.grf already tested
+	Query: Size 12 - Index 34 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_34
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_34 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_34
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 2 1 3 8 5 7 9 4 6 11 10 0 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 1.10654e+06 ms
+Running Time: 1106.54
+Total Split Count Exceeded: 18816
+Split Count Exceeded: 18816
+Total Number of Solution: 1412314921
+Number of Solutions: 1412314921
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 34 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_34.sub.grf already tested
+	Query: Size 12 - Index 35 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_35
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_35 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_35
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2794.49 ms
+
+Sorting Nodes
+Pattern order: 5 6 9 1 11 2 0 3 8 7 10 4 
+Sorting time: 1.30061 ms
+Compute Pattern Nodes Predecessor: 1.30061 ms
+Total Matching Time: 809831 ms
+Running Time: 809.831
+Total Split Count Exceeded: 17032
+Split Count Exceeded: 17032
+Total Number of Solution: 1450138899
+Number of Solutions: 1450138899
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 35 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_35.sub.grf already tested
+	Query: Size 12 - Index 36 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_36.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_36.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_36.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2796.81 ms
+
+Sorting Nodes
+Pattern order: 0 11 6 8 10 2 9 5 7 4 3 1 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 2.92868e+06 ms
+Running Time: 2928.68
+Total Split Count Exceeded: 70120
+Split Count Exceeded: 70120
+Total Number of Solution: 3412863854
+Number of Solutions: 3412863854
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 36 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_36 already tested
+	Query: Size 12 - Index 37 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_37.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_37.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Timeout
+Terminating process
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 37 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_37 already tested
+	Query: Size 12 - Index 38 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_38
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_38 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_38
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 6 4 10 8 3 1 0 2 5 7 9 11 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 686729 ms
+Running Time: 686.729
+Total Split Count Exceeded: 15633
+Split Count Exceeded: 15633
+Total Number of Solution: 2171019806
+Number of Solutions: 2171019806
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 38 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_38.sub.grf already tested
+	Query: Size 12 - Index 39 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_39
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_39 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_39
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 1 5 3 8 4 2 0 10 7 11 9 6 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 1.882e+06 ms
+Running Time: 1882.0
+Total Split Count Exceeded: 34369
+Split Count Exceeded: 34369
+Total Number of Solution: 3135411341
+Number of Solutions: 3135411341
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 39 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_39.sub.grf already tested
+	Query: Size 12 - Index 40 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_40.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_40.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_40.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 7 9 5 11 2 6 1 3 0 4 10 8 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 63528.6 ms
+Running Time: 63.5286
+Total Split Count Exceeded: 1089
+Split Count Exceeded: 1089
+Total Number of Solution: 4207274929
+Number of Solutions: 4207274929
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 40 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_40 already tested
+	Query: Size 12 - Index 41 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_41
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_41 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Timeout
+Terminating process
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 41 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_41.sub.grf already tested
+	Query: Size 12 - Index 42 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_42
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_42 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_42
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 2 0 1 6 5 4 11 3 9 10 8 7 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 115687 ms
+Running Time: 115.687
+Total Split Count Exceeded: 2031
+Split Count Exceeded: 2031
+Total Number of Solution: 1893139310
+Number of Solutions: 1893139310
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 42 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_42.sub.grf already tested
+	Query: Size 12 - Index 43 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_43.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_43.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_43.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2797.04 ms
+
+Sorting Nodes
+Pattern order: 2 1 10 4 11 5 0 6 9 3 7 8 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 203655 ms
+Running Time: 203.655
+Total Split Count Exceeded: 4284
+Split Count Exceeded: 4284
+Total Number of Solution: 3758567625
+Number of Solutions: 3758567625
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 43 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_43 already tested
+	Query: Size 12 - Index 44 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_44
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_44 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_44
+Loading Graph Undirected: 1
+Pattern Loading Time: 8.96528 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 8.96528 ms
+
+Sorting Nodes
+Pattern order: 3 10 2 0 8 1 5 6 7 4 11 9 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 711891 ms
+Running Time: 711.891
+Total Split Count Exceeded: 11836
+Split Count Exceeded: 11836
+Total Number of Solution: 2273606817
+Number of Solutions: 2273606817
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 44 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_44.sub.grf already tested
+	Query: Size 12 - Index 45 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_45
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_45 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Timeout
+Terminating process
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 45 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_45.sub.grf already tested
+	Query: Size 12 - Index 46 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_46
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_46 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Timeout
+Terminating process
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 46 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_46.sub.grf already tested
+	Query: Size 12 - Index 47 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_47.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_47.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_47.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 2 1 4 8 0 10 3 11 6 7 5 9 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 191664 ms
+Running Time: 191.664
+Total Split Count Exceeded: 3565
+Split Count Exceeded: 3565
+Total Number of Solution: 3353774792
+Number of Solutions: 3353774792
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 47 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_47 already tested
+	Query: Size 12 - Index 48 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_48.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_48.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_48.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 3 4 2 1 0 8 5 7 11 10 6 9 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 465734 ms
+Running Time: 465.734
+Total Split Count Exceeded: 9791
+Split Count Exceeded: 9791
+Total Number of Solution: 3427092443
+Number of Solutions: 3427092443
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 48 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_48 already tested
+	Query: Size 12 - Index 49 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_49.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_49.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_49.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 2 1 5 0 3 8 4 10 7 6 11 9 
+Sorting time: 1.12278 ms
+Compute Pattern Nodes Predecessor: 1.12278 ms
+Total Matching Time: 371973 ms
+Running Time: 371.973
+Total Split Count Exceeded: 6597
+Split Count Exceeded: 6597
+Total Number of Solution: 2916872242
+Number of Solutions: 2916872242
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 49 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_49 already tested
+	Query: Size 12 - Index 50 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_50.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_50.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_50.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 3 0 2 1 7 9 11 4 6 8 10 5 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 115192 ms
+Running Time: 115.192
+Total Split Count Exceeded: 2283
+Split Count Exceeded: 2283
+Total Number of Solution: 4067597296
+Number of Solutions: 4067597296
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 50 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_50 already tested
+	Query: Size 12 - Index 51 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_51
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_51 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_51
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 2 8 1 6 4 10 9 3 7 11 0 5 
+Sorting time: 1.6785 ms
+Compute Pattern Nodes Predecessor: 1.6785 ms
+Total Matching Time: 82600.4 ms
+Running Time: 82.6004
+Total Split Count Exceeded: 2174
+Split Count Exceeded: 2174
+Total Number of Solution: 840158038
+Number of Solutions: 840158038
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 51 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_51.sub.grf already tested
+	Query: Size 12 - Index 52 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_52
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_52 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_52
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2718.16 ms
+
+Sorting Nodes
+Pattern order: 8 4 3 1 2 6 10 0 9 7 11 5 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 597464 ms
+Running Time: 597.464
+Total Split Count Exceeded: 12183
+Split Count Exceeded: 12183
+Total Number of Solution: 3574675453
+Number of Solutions: 3574675453
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 52 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_52.sub.grf already tested
+	Query: Size 12 - Index 53 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_53
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_53 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_53
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 0 4 2 9 3 1 7 5 6 8 11 10 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 3.18444e+06 ms
+Running Time: 3184.44
+Total Split Count Exceeded: 66083
+Split Count Exceeded: 66083
+Total Number of Solution: 1378148258
+Number of Solutions: 1378148258
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 53 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_53.sub.grf already tested
+	Query: Size 12 - Index 54 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_54.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_54.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_54.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 5 4 10 9 6 7 1 8 3 0 11 2 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 616189 ms
+Running Time: 616.189
+Total Split Count Exceeded: 14227
+Split Count Exceeded: 14227
+Total Number of Solution: 1048374247
+Number of Solutions: 1048374247
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 54 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_54 already tested
+	Query: Size 12 - Index 55 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_55
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_55 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_55
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 2 5 9 3 6 0 10 8 11 1 7 4 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 591916 ms
+Running Time: 591.916
+Total Split Count Exceeded: 12325
+Split Count Exceeded: 12325
+Total Number of Solution: 3856321448
+Number of Solutions: 3856321448
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 55 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_55.sub.grf already tested
+	Query: Size 12 - Index 56 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_56.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_56.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_56.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 3 1 2 11 4 5 0 7 8 10 6 9 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 2.95094e+06 ms
+Running Time: 2950.94
+Total Split Count Exceeded: 67325
+Split Count Exceeded: 67325
+Total Number of Solution: 402478080
+Number of Solutions: 402478080
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 56 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_56 already tested
+	Query: Size 12 - Index 57 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_57
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_57 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_57
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2881.21 ms
+
+Sorting Nodes
+Pattern order: 2 3 1 0 7 11 8 4 5 6 9 10 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 250236 ms
+Running Time: 250.236
+Total Split Count Exceeded: 5438
+Split Count Exceeded: 5438
+Total Number of Solution: 69520360
+Number of Solutions: 69520360
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 57 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_57.sub.grf already tested
+	Query: Size 12 - Index 58 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_58
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_58 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_58
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 4 2 0 8 7 1 10 5 3 9 11 6 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 67620.4 ms
+Running Time: 67.62039999999999
+Total Split Count Exceeded: 1124
+Split Count Exceeded: 1124
+Total Number of Solution: 4091874842
+Number of Solutions: 4091874842
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 58 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_58.sub.grf already tested
+	Query: Size 12 - Index 59 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_59
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_59 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_59
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2763.09 ms
+
+Sorting Nodes
+Pattern order: 2 1 5 6 3 4 7 8 9 0 10 11 
+Sorting time: 1.29664 ms
+Compute Pattern Nodes Predecessor: 1.29664 ms
+Total Matching Time: 310680 ms
+Running Time: 310.68
+Total Split Count Exceeded: 6666
+Split Count Exceeded: 6666
+Total Number of Solution: 714267590
+Number of Solutions: 714267590
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 59 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_59.sub.grf already tested
+	Query: Size 12 - Index 60 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_60.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_60.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_60.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 1 2 4 6 8 7 3 10 0 11 9 5 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0.371712 ms
+Total Matching Time: 348777 ms
+Running Time: 348.777
+Total Split Count Exceeded: 5883
+Split Count Exceeded: 5883
+Total Number of Solution: 1264179582
+Number of Solutions: 1264179582
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 60 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_60 already tested
+	Query: Size 12 - Index 61 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_61
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_61 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_61
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 4 1 5 3 8 2 0 11 9 7 6 10 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 1.45699e+06 ms
+Running Time: 1456.99
+Total Split Count Exceeded: 32387
+Split Count Exceeded: 32387
+Total Number of Solution: 1392285289
+Number of Solutions: 1392285289
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 61 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_61.sub.grf already tested
+	Query: Size 12 - Index 62 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_62
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_62 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_62
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2786.75 ms
+
+Sorting Nodes
+Pattern order: 7 1 0 4 10 3 8 6 5 2 9 11 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 596929 ms
+Running Time: 596.929
+Total Split Count Exceeded: 14568
+Split Count Exceeded: 14568
+Total Number of Solution: 2935375917
+Number of Solutions: 2935375917
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 62 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_62.sub.grf already tested
+	Query: Size 12 - Index 63 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_63
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_63 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_63
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2789.04 ms
+
+Sorting Nodes
+Pattern order: 2 11 0 7 6 4 5 3 10 1 9 8 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 295736 ms
+Running Time: 295.736
+Total Split Count Exceeded: 5206
+Split Count Exceeded: 5206
+Total Number of Solution: 3027161430
+Number of Solutions: 3027161430
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 63 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_63.sub.grf already tested
+	Query: Size 12 - Index 64 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_64
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_64 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_64
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2752.21 ms
+
+Sorting Nodes
+Pattern order: 7 11 8 0 5 1 10 2 3 6 9 4 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 265223 ms
+Running Time: 265.223
+Total Split Count Exceeded: 6329
+Split Count Exceeded: 6329
+Total Number of Solution: 889600082
+Number of Solutions: 889600082
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 64 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_64.sub.grf already tested
+	Query: Size 12 - Index 65 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_65.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_65.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_65.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2756.29 ms
+
+Sorting Nodes
+Pattern order: 0 7 2 3 4 1 9 11 10 5 6 8 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 336610 ms
+Running Time: 336.61
+Total Split Count Exceeded: 6940
+Split Count Exceeded: 6940
+Total Number of Solution: 1928465104
+Number of Solutions: 1928465104
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 65 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_65 already tested
+	Query: Size 12 - Index 66 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_66
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_66 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_66
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2781.84 ms
+
+Sorting Nodes
+Pattern order: 5 1 7 10 0 2 3 4 6 11 8 9 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 1.00914e+06 ms
+Running Time: 1009.14
+Total Split Count Exceeded: 18018
+Split Count Exceeded: 18018
+Total Number of Solution: 1672320470
+Number of Solutions: 1672320470
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 66 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_66.sub.grf already tested
+	Query: Size 12 - Index 67 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_67.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_67.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_67.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2787.01 ms
+
+Sorting Nodes
+Pattern order: 3 1 5 0 6 4 8 10 9 2 11 7 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 130043 ms
+Running Time: 130.043
+Total Split Count Exceeded: 2214
+Split Count Exceeded: 2214
+Total Number of Solution: 3649857296
+Number of Solutions: 3649857296
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 67 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_67 already tested
+	Query: Size 12 - Index 68 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_68.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_68.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_68.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 6 4 8 3 7 10 0 1 2 5 9 11 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 283342 ms
+Running Time: 283.342
+Total Split Count Exceeded: 4908
+Split Count Exceeded: 4908
+Total Number of Solution: 191413883
+Number of Solutions: 191413883
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 68 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_68 already tested
+	Query: Size 12 - Index 69 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_69.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_69.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_69.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2766.14 ms
+
+Sorting Nodes
+Pattern order: 8 1 7 6 3 9 11 5 2 0 10 4 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 1.07785e+06 ms
+Running Time: 1077.85
+Total Split Count Exceeded: 19317
+Split Count Exceeded: 19317
+Total Number of Solution: 1745570289
+Number of Solutions: 1745570289
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 69 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_69 already tested
+	Query: Size 12 - Index 70 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_70.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_70.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_70.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 6 5 8 10 4 11 9 2 3 0 7 1 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 1.13019e+06 ms
+Running Time: 1130.19
+Total Split Count Exceeded: 27000
+Split Count Exceeded: 27000
+Total Number of Solution: 370077136
+Number of Solutions: 370077136
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 70 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_70 already tested
+	Query: Size 12 - Index 71 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_71.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_71.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_71.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 5 3 1 8 0 2 4 9 6 10 7 11 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 1.08013e+06 ms
+Running Time: 1080.13
+Total Split Count Exceeded: 22158
+Split Count Exceeded: 22158
+Total Number of Solution: 1493114018
+Number of Solutions: 1493114018
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 71 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_71 already tested
+	Query: Size 12 - Index 72 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_72
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_72 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_72
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 2 7 9 3 11 0 8 6 5 1 10 4 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 543786 ms
+Running Time: 543.786
+Total Split Count Exceeded: 11441
+Split Count Exceeded: 11441
+Total Number of Solution: 3461543768
+Number of Solutions: 3461543768
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 72 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_72.sub.grf already tested
+	Query: Size 12 - Index 73 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_73
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_73 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_73
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 3 8 1 0 2 9 6 7 4 10 11 5 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 39631.3 ms
+Running Time: 39.6313
+Total Split Count Exceeded: 765
+Split Count Exceeded: 765
+Total Number of Solution: 1589930178
+Number of Solutions: 1589930178
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 73 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_73.sub.grf already tested
+	Query: Size 12 - Index 74 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_74
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_74 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_74
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 4 6 10 0 5 1 2 8 9 11 7 3 
+Sorting time: 0.827936 ms
+Compute Pattern Nodes Predecessor: 0.827936 ms
+Total Matching Time: 381848 ms
+Running Time: 381.848
+Total Split Count Exceeded: 7757
+Split Count Exceeded: 7757
+Total Number of Solution: 3917784520
+Number of Solutions: 3917784520
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 74 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_74.sub.grf already tested
+	Query: Size 12 - Index 75 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_75.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_75.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_75.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 2 3 9 7 11 6 4 8 5 1 0 10 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 1.09616e+06 ms
+Running Time: 1096.16
+Total Split Count Exceeded: 21815
+Split Count Exceeded: 21815
+Total Number of Solution: 3501487217
+Number of Solutions: 3501487217
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 75 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_75 already tested
+	Query: Size 12 - Index 76 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_76
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_76 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_76
+Loading Graph Undirected: 1
+Pattern Loading Time: 8.23501 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 8.23501 ms
+
+Sorting Nodes
+Pattern order: 3 2 4 1 0 6 9 7 8 11 5 10 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 3.21936e+06 ms
+Running Time: 3219.36
+Total Split Count Exceeded: 65001
+Split Count Exceeded: 65001
+Total Number of Solution: 1315240554
+Number of Solutions: 1315240554
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 76 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_76.sub.grf already tested
+	Query: Size 12 - Index 77 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_77.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_77.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_77.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 8.41411 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2688.9 ms
+
+Sorting Nodes
+Pattern order: 3 4 6 1 7 2 5 8 10 9 0 11 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 118756 ms
+Running Time: 118.756
+Total Split Count Exceeded: 2619
+Split Count Exceeded: 2619
+Total Number of Solution: 2658131970
+Number of Solutions: 2658131970
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 77 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_77 already tested
+	Query: Size 12 - Index 78 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_78
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_78 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Timeout
+Terminating process
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 78 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_78.sub.grf already tested
+	Query: Size 12 - Index 79 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_79.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_79.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_79.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 3 7 6 5 4 9 1 0 11 10 2 8 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 796207 ms
+Running Time: 796.207
+Total Split Count Exceeded: 14148
+Split Count Exceeded: 14148
+Total Number of Solution: 3029159549
+Number of Solutions: 3029159549
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 79 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_79 already tested
+	Query: Size 12 - Index 80 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_80
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_80 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_80
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 1 6 0 2 3 5 7 11 4 9 10 8 
+Sorting time: 1.03066 ms
+Compute Pattern Nodes Predecessor: 1.03066 ms
+Total Matching Time: 1.27349e+06 ms
+Running Time: 1273.49
+Total Split Count Exceeded: 25692
+Split Count Exceeded: 25692
+Total Number of Solution: 3725034456
+Number of Solutions: 3725034456
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 80 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_80.sub.grf already tested
+	Query: Size 12 - Index 81 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_81.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_81.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Timeout
+Terminating process
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 81 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_81 already tested
+	Query: Size 12 - Index 82 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_82
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_82 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_82
+Loading Graph Undirected: 1
+Pattern Loading Time: 8.17469 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 8.17469 ms
+
+Sorting Nodes
+Pattern order: 2 5 4 9 8 6 1 0 3 10 7 11 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 548794 ms
+Running Time: 548.794
+Total Split Count Exceeded: 10907
+Split Count Exceeded: 10907
+Total Number of Solution: 2317775576
+Number of Solutions: 2317775576
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 82 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_82.sub.grf already tested
+	Query: Size 12 - Index 83 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_83.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_83.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_83.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 8.17562 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 8.17562 ms
+
+Sorting Nodes
+Pattern order: 0 11 6 2 4 9 7 1 8 5 3 10 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 647805 ms
+Running Time: 647.805
+Total Split Count Exceeded: 14481
+Split Count Exceeded: 14481
+Total Number of Solution: 3070676374
+Number of Solutions: 3070676374
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 83 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_83 already tested
+	Query: Size 12 - Index 84 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_84
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_84 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_84
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 1 2 6 10 5 0 7 4 3 8 9 11 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 97328.5 ms
+Running Time: 97.3285
+Total Split Count Exceeded: 2276
+Split Count Exceeded: 2276
+Total Number of Solution: 2415685309
+Number of Solutions: 2415685309
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 84 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_84.sub.grf already tested
+	Query: Size 12 - Index 85 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_85
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_85 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_85
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 9 7 5 2 10 11 6 3 0 4 1 8 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 1.00865e+06 ms
+Running Time: 1008.65
+Total Split Count Exceeded: 20474
+Split Count Exceeded: 20474
+Total Number of Solution: 2471619404
+Number of Solutions: 2471619404
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 85 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_85.sub.grf already tested
+	Query: Size 12 - Index 86 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_86.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_86.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_86.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 1 11 9 8 4 0 3 5 2 7 10 6 
+Sorting time: 0.874176 ms
+Compute Pattern Nodes Predecessor: 0.874176 ms
+Total Matching Time: 2.47338e+06 ms
+Running Time: 2473.38
+Total Split Count Exceeded: 43646
+Split Count Exceeded: 43646
+Total Number of Solution: 1299866846
+Number of Solutions: 1299866846
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 86 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_86 already tested
+	Query: Size 12 - Index 87 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_87.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_87.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_87.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2908.23 ms
+
+Sorting Nodes
+Pattern order: 6 0 7 8 10 4 2 1 5 11 3 9 
+Sorting time: 1.49402 ms
+Compute Pattern Nodes Predecessor: 1.49402 ms
+Total Matching Time: 232086 ms
+Running Time: 232.086
+Total Split Count Exceeded: 5112
+Split Count Exceeded: 5112
+Total Number of Solution: 4017525869
+Number of Solutions: 4017525869
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 87 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_87 already tested
+	Query: Size 12 - Index 88 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_88
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_88 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_88
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 3 2 6 11 1 0 9 4 5 7 10 8 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 1.34536e+06 ms
+Running Time: 1345.36
+Total Split Count Exceeded: 30512
+Split Count Exceeded: 30512
+Total Number of Solution: 3551788265
+Number of Solutions: 3551788265
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 88 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_88.sub.grf already tested
+	Query: Size 12 - Index 89 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_89.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_89.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_89.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2761.45 ms
+
+Sorting Nodes
+Pattern order: 0 6 1 7 11 2 9 3 10 5 8 4 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 2.26667e+06 ms
+Running Time: 2266.67
+Total Split Count Exceeded: 45810
+Split Count Exceeded: 45810
+Total Number of Solution: 3060192474
+Number of Solutions: 3060192474
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 89 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_89 already tested
+	Query: Size 12 - Index 90 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_90.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_90.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_90.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 9 8 5 0 1 4 7 3 11 2 10 6 
+Sorting time: 2.02771 ms
+Compute Pattern Nodes Predecessor: 2.02771 ms
+Total Matching Time: 153202 ms
+Running Time: 153.202
+Total Split Count Exceeded: 3380
+Split Count Exceeded: 3380
+Total Number of Solution: 2811329646
+Number of Solutions: 2811329646
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 90 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_90 already tested
+	Query: Size 12 - Index 91 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_91.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_91.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_91.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2828.77 ms
+
+Sorting Nodes
+Pattern order: 8 1 0 9 2 10 4 7 11 3 5 6 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 1.20068e+06 ms
+Running Time: 1200.68
+Total Split Count Exceeded: 20802
+Split Count Exceeded: 20802
+Total Number of Solution: 4106660590
+Number of Solutions: 4106660590
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 91 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_91 already tested
+	Query: Size 12 - Index 92 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_92
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_92 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_92
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2708.06 ms
+
+Sorting Nodes
+Pattern order: 6 5 1 11 10 2 0 4 7 3 9 8 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 94175 ms
+Running Time: 94.175
+Total Split Count Exceeded: 2086
+Split Count Exceeded: 2086
+Total Number of Solution: 1634940817
+Number of Solutions: 1634940817
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 92 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_92.sub.grf already tested
+	Query: Size 12 - Index 93 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_93.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_93.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_93.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 9.36931 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2773.3 ms
+
+Sorting Nodes
+Pattern order: 7 6 1 3 5 4 0 11 10 9 8 2 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 804874 ms
+Running Time: 804.874
+Total Split Count Exceeded: 14375
+Split Count Exceeded: 14375
+Total Number of Solution: 3106941746
+Number of Solutions: 3106941746
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 93 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_93 already tested
+	Query: Size 12 - Index 94 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_94.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_94.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_94.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 5 1 6 9 2 10 7 8 11 4 0 3 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 253093 ms
+Running Time: 253.093
+Total Split Count Exceeded: 4438
+Split Count Exceeded: 4438
+Total Number of Solution: 4022485904
+Number of Solutions: 4022485904
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 94 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_94 already tested
+	Query: Size 12 - Index 95 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_95.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_95.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_95.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 6 0 1 10 3 5 9 4 2 8 7 11 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 696992 ms
+Running Time: 696.992
+Total Split Count Exceeded: 13395
+Split Count Exceeded: 13395
+Total Number of Solution: 1509561260
+Number of Solutions: 1509561260
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 95 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_95 already tested
+	Query: Size 12 - Index 96 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_96
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_96 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Timeout
+Terminating process
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 96 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_96.sub.grf already tested
+	Query: Size 12 - Index 97 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_97.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_97.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_97.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 8 1 5 9 3 2 0 7 4 11 6 10 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 3.55571e+06 ms
+Running Time: 3555.71
+Total Split Count Exceeded: 80858
+Split Count Exceeded: 80858
+Total Number of Solution: 2771607871
+Number of Solutions: 2771607871
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 97 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_97 already tested
+	Query: Size 12 - Index 98 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_98.sub.grf
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_98.sub.grf /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_98.sub.grf
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 0 ms
+
+Sorting Nodes
+Pattern order: 8 2 1 4 5 6 0 10 7 9 11 3 
+Sorting time: 0 ms
+Compute Pattern Nodes Predecessor: 0 ms
+Total Matching Time: 600768 ms
+Running Time: 600.768
+Total Split Count Exceeded: 10632
+Split Count Exceeded: 10632
+Total Number of Solution: 2597863076
+Number of Solutions: 2597863076
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 98 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_98 already tested
+	Query: Size 12 - Index 99 - 16
+	Testing Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_99
+	Data File: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Running VF3-GPU
+Command: /graph-matching-analysis/vfgpu/vfgpu /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_99 /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph 20971520 1 0
+Running with timeout 3600
+Completed
+Completed check the results
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_99
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2789.14 ms
+
+Sorting Nodes
+Pattern order: 1 9 3 6 10 2 4 11 5 7 0 8 
+Sorting time: 1.38192 ms
+Compute Pattern Nodes Predecessor: 1.38192 ms
+Total Matching Time: 270184 ms
+Running Time: 270.184
+Total Split Count Exceeded: 5431
+Split Count Exceeded: 5431
+Total Number of Solution: 1401800482
+Number of Solutions: 1401800482
+Log saved to logs/log.txt
+Updating results
+Algo prop: dblp_label_16_graphs_induced_1_node_induced_0_W_20971520_undirected_1_query_size_12
+	Query: Size 12 - Index 99 - 16
+	Query: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_99.sub.grf already tested

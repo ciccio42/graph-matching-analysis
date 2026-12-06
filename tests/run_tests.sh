@@ -63,8 +63,9 @@ t_fastiso() { run_in "$IMG_VFGPU" fastiso '
     echo "--- sub-iso";      ./build/bin/Release/FASTiso -A sub-iso -F grf -G '"$D"'/query.grf '"$D"'/target.grf'; }
 
 t_egsm() { run_in "$IMG_EGSM" egsm '
-    cd baseline_algorithms/EGSM && cmake -S . -B build -DCMAKE_BUILD_TYPE=Release >/dev/null && cmake --build build -j
-    ./build/EGSM -q '"$D"'/query.egsm -d '"$D"'/target.egsm'; }
+    # built in /tmp: build/ is versioned in the EGSM repository
+    cd baseline_algorithms/EGSM && cmake -S . -B /tmp/egsm-build -DCMAKE_BUILD_TYPE=Release >/dev/null && cmake --build /tmp/egsm-build -j
+    /tmp/egsm-build/EGSM -q '"$D"'/query.egsm -d '"$D"'/target.egsm'; }
 
 # T-DFS reads its own binary format: test on the data shipped with the repository.
 # It needs compute capability >= 7.0 (__nanosleep): on older GPUs it is only compiled.
@@ -78,12 +79,14 @@ t_tdfs() {
     make OPTIONS="-arch=sm_'"$arch"' -Xptxas -v -maxrregcount 64 -Lbliss -lbliss" DEBUG=-O3
     '"$run"; }
 
-# GSI is used through its Python wrapper (pybind11); pybind11 and networkx are installed in /tmp
+# GSI is used through its Python wrapper (pybind11). It is built in a copy under /tmp, so the
+# repository (which versions some build products) is not modified; pybind11 and networkx go in /tmp/py
 t_gsi() { run_in "$IMG_VFGPU" gsi '
     pip3 install -q --target /tmp/py pybind11 networkx && export PYTHONPATH=/tmp/py
-    cd baseline_algorithms/GSI/GSI_cpp && rm -f objs/*.o isomorphism*.so
+    mkdir -p /tmp/gsi && cp -r baseline_algorithms/GSI/GSI.py baseline_algorithms/GSI/GSI_cpp /tmp/gsi/
+    cd /tmp/gsi/GSI_cpp && rm -f objs/*.o isomorphism*.so
     make "isomorphism$(python3-config --extension-suffix)" CUDA_PATH=/usr/local/cuda GPU_ARCHITECTURE=sm_'"$GPU_ARCH"'
-    cd /graph-matching-analysis && python3 tests/gsi_test.py '"$D"'/query.gsi '"$D"'/target.gsi'; }
+    cd /graph-matching-analysis && GSI_DIR=/tmp/gsi python3 tests/gsi_test.py '"$D"'/query.gsi '"$D"'/target.gsi'; }
 
 t_vf-gpu() { run_in "$IMG_VFGPU" vf-gpu '
     cd vf_gpu_published/VF-GPU && mkdir -p logs && make -B

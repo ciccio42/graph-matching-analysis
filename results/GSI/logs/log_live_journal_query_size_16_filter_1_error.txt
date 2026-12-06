@@ -1,0 +1,2 @@
+CUDA error at: match/Match.cu:1401
+out of memory cudaGetLastError()

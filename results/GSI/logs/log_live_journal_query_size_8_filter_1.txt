@@ -1,0 +1,11 @@
+Using device 0:
+NVIDIA TITAN Xp; global mem: 12774801408B; compute v6.1; clock: 1582000 kHz; shared mem: 49152B; block threads: 1024; SM count: 30
+GPU selected
+GPU warmup finished
+check heap limit: 8388608
+maximum degree: 4
+time of preprocessing(not included in matching): 0 ms
+maximum degree: 22887
+time of preprocessing(not included in matching): 20428 ms
+data vertex num: 4847571 bitset size: 605948B
+start node found: 6 2 candidate size: 1197740

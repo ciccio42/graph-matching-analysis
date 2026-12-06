@@ -1,0 +1,190 @@
+####
+
+Pattern: /dataset/DBLP/8/node_induced/label_64/connected_query_0_64.sub.grf-Target: /dataset/DBLP/data_64.grf-W: 20971520-Enumerate Only: true
+Pattern Loading Time: 0.000000 ms
+Target Loading Time: 0.000000 ms
+Total Matching Time: 0.000000 ms
+Total Split Count Exceeded: 0
+Total Number of Solution: 55
+####
+
+####
+
+Pattern: /dataset/DBLP/8/node_induced/label_64/connected_query_0_64.sub.grf-Target: /dataset/DBLP/data_64.grf-W: 20971520-Enumerate Only: false
+Pattern Loading Time: 0.000000 ms
+Target Loading Time: 2834.087891 ms
+Total Matching Time: 2834.087891 ms
+Total Split Count Exceeded: 0
+Total Number of Solution: 55
+####
+
+####
+
+Pattern: /dataset/DBLP/8/node_induced/label_64/connected_query_0_64.sub.grf-Target: /dataset/DBLP/data_64.grf-W: 20971520-Enumerate Only: true
+Pattern Loading Time: 0.000000 ms
+Target Loading Time: 0.000000 ms
+Total Matching Time: 0.000000 ms
+Total Split Count Exceeded: 0
+Total Number of Solution: 55
+####
+
+####
+
+Pattern: /dataset/DBLP/8/node_induced/label_64/connected_query_0_64.sub.grf-Target: /dataset/DBLP/data_64.grf-W: 20971520-Enumerate Only: false
+Pattern Loading Time: 0.000000 ms
+Target Loading Time: 0.000000 ms
+Total Matching Time: 0.000000 ms
+Total Split Count Exceeded: 0
+Total Number of Solution: 55
+####
+
+####
+
+Pattern: /dataset/DBLP/8/node_induced/label_64/connected_query_0_64.sub.grf-Target: /dataset/DBLP/data_64.grf-W: 20971520-Enumerate Only: false
+Pattern Loading Time: 0.000000 ms
+Target Loading Time: 0.000000 ms
+Total Matching Time: 0.000000 ms
+Total Split Count Exceeded: 0
+Total Number of Solution: 55
+####
+
+####
+
+Pattern: /dataset/DBLP/8/node_induced/label_64/connected_query_0_64.sub.grf-Target: /dataset/DBLP/data_64.grf-W: 20971520-Enumerate Only: false
+Pattern Loading Time: 0.000000 ms
+Target Loading Time: 2786.075195 ms
+Total Matching Time: 2786.075195 ms
+Total Split Count Exceeded: 0
+Total Number of Solution: 55
+####
+
+####
+
+Pattern: /dataset/DBLP/8/node_induced/label_64/connected_query_0_64.sub.grf-Target: /dataset/DBLP/data_64.grf-W: 20971520-Enumerate Only: false
+Pattern Loading Time: 0.000000 ms
+Target Loading Time: 0.000000 ms
+Total Matching Time: 0.000000 ms
+Total Split Count Exceeded: 0
+Total Number of Solution: 55
+####
+
+####
+
+Pattern: /dataset/DBLP/8/node_induced/label_64/connected_query_0_64.sub.grf-Target: /dataset/DBLP/data_64.grf-W: 20971520-Enumerate Only: false
+Pattern Loading Time: 0.000000 ms
+Target Loading Time: 2746.219238 ms
+Total Matching Time: 2746.219238 ms
+Total Split Count Exceeded: 0
+Total Number of Solution: 55
+####
+
+####
+
+Pattern: /dataset/DBLP/8/node_induced/label_64/connected_query_0_64.sub.grf-Target: /dataset/DBLP/data_64.grf-W: 20971520-Enumerate Only: false
+Pattern Loading Time: 0.000000 ms
+Target Loading Time: 2789.366699 ms
+Total Matching Time: 2789.366699 ms
+Total Split Count Exceeded: 0
+Total Number of Solution: 55
+####
+
+####
+
+Pattern: /dataset/DBLP/8/node_induced/label_64/connected_query_0_64.sub.grf-Target: /dataset/DBLP/data_64.grf-W: 20971520-Enumerate Only: false
+Pattern Loading Time: 0.000000 ms
+Target Loading Time: 0.000000 ms
+Total Matching Time: 0.000000 ms
+Total Split Count Exceeded: 0
+Total Number of Solution: 55
+####
+
+####
+
+Pattern: /dataset/DBLP/8/node_induced/label_64/connected_query_0_64.sub.grf-Target: /dataset/DBLP/data_64.grf-W: 20971520-Enumerate Only: true
+Pattern Loading Time: 0.000000 ms
+Target Loading Time: 0.000000 ms
+Total Matching Time: 0.000000 ms
+Total Split Count Exceeded: 0
+Total Number of Solution: 55
+####
+
+####
+
+Pattern: /dataset/DBLP/8/node_induced/label_64/connected_query_0_64.sub.grf-Target: /dataset/DBLP/data_64.grf-W: 20971520-Enumerate Only: true
+Pattern Loading Time: 0.000000 ms
+Target Loading Time: 0.000000 ms
+Total Matching Time: 0.000000 ms
+Total Split Count Exceeded: 0
+Total Number of Solution: 55
+####
+
+####
+
+Pattern: /dataset/DBLP/8/node_induced/label_64/connected_query_0_64.sub.grf-Target: /dataset/DBLP/data_64.grf-W: 20971520-Enumerate Only: false
+Pattern Loading Time: 0.000000 ms
+Target Loading Time: 2763.318604 ms
+Total Matching Time: 2763.318604 ms
+Total Split Count Exceeded: 0
+Total Number of Solution: 55
+####
+
+####
+
+Pattern: /dataset/DBLP/8/node_induced/label_64/connected_query_0_64.sub.grf-Target: /dataset/DBLP/data_64.grf-W: 20971520-Enumerate Only: true
+Pattern Loading Time: 0.000000 ms
+Target Loading Time: 0.000000 ms
+Total Matching Time: 0.000000 ms
+Total Split Count Exceeded: 0
+Total Number of Solution: 55
+####
+
+####
+
+Pattern: /dataset/DBLP/8/node_induced/label_64/connected_query_0_64.sub.grf-Target: /dataset/DBLP/data_64.grf-W: 20971520-Enumerate Only: true
+Pattern Loading Time: 0.000000 ms
+Target Loading Time: 2692.927734 ms
+Total Matching Time: 2692.927734 ms
+Total Split Count Exceeded: 0
+Total Number of Solution: 55
+####
+
+####
+
+Pattern: /graph-matching-analysis/tests/data/query.grf-Target: /graph-matching-analysis/tests/data/target.grf-W: 100000000-Enumerate Only: true
+Pattern Loading Time: 0.000000 ms
+Target Loading Time: 0.000000 ms
+Total Matching Time: 0.000000 ms
+Total Split Count Exceeded: 0
+Total Number of Solution: 280
+####
+
+####
+
+Pattern: /graph-matching-analysis/tests/data/query.grf-Target: /graph-matching-analysis/tests/data/target.grf-W: 100000000-Enumerate Only: true
+Pattern Loading Time: 0.000000 ms
+Target Loading Time: 0.000000 ms
+Total Matching Time: 0.000000 ms
+Total Split Count Exceeded: 0
+Total Number of Solution: 94
+####
+
+####
+
+Pattern: /graph-matching-analysis/tests/data/query.grf-Target: /graph-matching-analysis/tests/data/target.grf-W: 100000000-Enumerate Only: true
+Pattern Loading Time: 0.000000 ms
+Target Loading Time: 0.000000 ms
+Total Matching Time: 0.000000 ms
+Total Split Count Exceeded: 0
+Total Number of Solution: 280
+####
+
+####
+
+Pattern: /graph-matching-analysis/tests/data/query.grf-Target: /graph-matching-analysis/tests/data/target.grf-W: 100000000-Enumerate Only: true
+Pattern Loading Time: 0.000000 ms
+Target Loading Time: 0.000000 ms
+Total Matching Time: 0.000000 ms
+Total Split Count Exceeded: 0
+Total Number of Solution: 94
+####
+

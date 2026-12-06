@@ -42,7 +42,9 @@ on `/graph-matching-analysis`.
 | `vfgpu_ssh` | `vfgpu/docker/Dockerfile` (same as `vf_gpu_published/VF-GPU/docker`) | CUDA 12.3, gcc 11, CMake 3.22 | VF-GPU, vfgpu, GSI, FASTiso |
 
 To build an image, run `source build_docker.sh` from the folder that contains its
-Dockerfile. GSI and T-DFS also ship their own Dockerfiles (`gsi_image` with
+Dockerfile; to start it, `source run_docker.sh`. Every `run_docker.sh` mounts this
+repository on `/graph-matching-analysis` (its path is computed from the script location)
+and `$DATASET_DIR` (default `/mnt/extra24g/frosa/dataset`) on `/dataset`. GSI and T-DFS also ship their own Dockerfiles (`gsi_image` with
 CUDA 12.5, `tdfs` with CUDA 11.6), but the images above are enough to build and run them.
 
 ## Build and run
@@ -71,6 +73,23 @@ Notes:
   mention: without it the program crashes.
 - **VF2.** The driver in `main.cc` ignores vertex labels and solves monomorphism
   (`VF2MonoState`).
+
+## Results
+
+The benchmark and analysis scripts of the dependencies have been changed to use the
+`results/` folder of this repository instead of their own `scripts/` folders:
+
+| Script | Writes / reads |
+|--------|----------------|
+| `baseline_algorithms/vf3lib/scripts/run_test.py` | `results/VF3/json/<dataset>`, `results/VF3/logs` |
+| `baseline_algorithms/EGSM/scripts/run_test.py`, `run_test_original_egsm_graphs.py` | `results/EGSM/json/<dataset>`, `results/EGSM/logs` |
+| `vfgpu/scripts/run_test.py` (and the same file in `vf_gpu_published/VF-GPU`) | `results/VF-GPU/json/<dataset>`, `results/VF-GPU/logs` |
+| `vfgpu/scripts/get_results.ipynb`, `analyze_results_w.py`, `analyze_results_w.ipynb`, `vfgpu_vs_vf.ipynb` | read `results/*/json`, save figures in `results/VF-GPU/plots` |
+| `baseline_algorithms/cnt_results.py` (this repository) | reads `results/VF3/json/web_Google` |
+
+The folder can be changed with the environment variable `GMA_RESULTS_DIR` (scripts) or
+`GMA_ROOT` (notebooks). These are local changes to the dependencies: commit them in
+their repositories to keep them.
 
 ## Input formats
 

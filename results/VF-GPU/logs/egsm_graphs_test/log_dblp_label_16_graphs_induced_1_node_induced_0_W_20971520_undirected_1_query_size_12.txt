@@ -1,0 +1,16 @@
+Logger initialized: logs/log.txt
+# Loading Pattern: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/query_graph/12/Q_99
+Loading Graph Undirected: 1
+Pattern Loading Time: 0 ms
+# Loading Target: /dataset/EGSM_GRAPHS/dblp/VF_format/label_16/data.graph
+Loading Graph Undirected: 1
+Target Loading Time: 2789.14 ms
+
+Sorting Nodes
+Pattern order: 1 9 3 6 10 2 4 11 5 7 0 8 
+Sorting time: 1.38192 ms
+Compute Pattern Nodes Predecessor: 1.38192 ms
+Total Matching Time: 270184 ms
+Total Split Count Exceeded: 5431
+Total Number of Solution: 1401800482
+Log saved to logs/log.txt

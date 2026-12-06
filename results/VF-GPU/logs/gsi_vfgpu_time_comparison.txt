@@ -1,0 +1,140 @@
+Database name: DBLP
+	Query size: 32
+	Query index: 15
+	Label size: 32
+	GSI no filter time: 1.029
+	VFGPU time: 1.52694
+
+Database name: DBLP
+	Query size: 32
+	Query index: 43
+	Label size: 32
+	GSI no filter time: 1.218
+	VFGPU time: 50.509
+
+Database name: DBLP
+	Query size: 32
+	Query index: 48
+	Label size: 32
+	GSI no filter time: 8.561
+	VFGPU time: 762.064
+
+Database name: DBLP
+	Query size: 32
+	Query index: 79
+	Label size: 32
+	GSI no filter time: 1.031
+	VFGPU time: 84.30330000000001
+
+Database name: DBLP
+	Query size: 32
+	Query index: 15
+	Label size: 32
+	GSI no filter time: 1.029
+	VFGPU time: 1.52694
+
+Database name: DBLP
+	Query size: 32
+	Query index: 43
+	Label size: 32
+	GSI no filter time: 1.218
+	VFGPU time: 50.509
+
+Database name: DBLP
+	Query size: 32
+	Query index: 48
+	Label size: 32
+	GSI no filter time: 8.561
+	VFGPU time: 762.064
+
+Database name: DBLP
+	Query size: 32
+	Query index: 79
+	Label size: 32
+	GSI no filter time: 1.031
+	VFGPU time: 84.30330000000001
+
+Database name: DBLP
+	Query size: 32
+	Query index: 15
+	Label size: 32
+	GSI no filter time: 1.029
+	VFGPU time: 1.52694
+
+Database name: DBLP
+	Query size: 32
+	Query index: 43
+	Label size: 32
+	GSI no filter time: 1.218
+	VFGPU time: 50.509
+
+Database name: DBLP
+	Query size: 32
+	Query index: 48
+	Label size: 32
+	GSI no filter time: 8.561
+	VFGPU time: 762.064
+
+Database name: DBLP
+	Query size: 32
+	Query index: 79
+	Label size: 32
+	GSI no filter time: 1.031
+	VFGPU time: 84.30330000000001
+
+Database name: DBLP
+	Query size: 32
+	Query index: 15
+	Label size: 32
+	GSI no filter time: 1.029
+	VFGPU time: 1.52694
+
+Database name: DBLP
+	Query size: 32
+	Query index: 43
+	Label size: 32
+	GSI no filter time: 1.218
+	VFGPU time: 50.509
+
+Database name: DBLP
+	Query size: 32
+	Query index: 48
+	Label size: 32
+	GSI no filter time: 8.561
+	VFGPU time: 762.064
+
+Database name: DBLP
+	Query size: 32
+	Query index: 79
+	Label size: 32
+	GSI no filter time: 1.031
+	VFGPU time: 84.30330000000001
+
+Database name: DBLP
+	Query size: 32
+	Query index: 15
+	Label size: 32
+	GSI no filter time: 1.029
+	VFGPU time: 1.52694
+
+Database name: DBLP
+	Query size: 32
+	Query index: 43
+	Label size: 32
+	GSI no filter time: 1.218
+	VFGPU time: 50.509
+
+Database name: DBLP
+	Query size: 32
+	Query index: 48
+	Label size: 32
+	GSI no filter time: 8.561
+	VFGPU time: 762.064
+
+Database name: DBLP
+	Query size: 32
+	Query index: 79
+	Label size: 32
+	GSI no filter time: 1.031
+	VFGPU time: 84.30330000000001
+

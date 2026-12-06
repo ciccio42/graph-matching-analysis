@@ -18,6 +18,7 @@ are **external dependencies**: they are described in
 | `query_device.cu` | Prints the properties of the available CUDA devices |
 | `docker-files/` | Main Docker image (CUDA 10.2, Ubuntu 20.04, gcc 7, CMake 3.21) and devcontainer |
 | `tests/` | Test graphs in every input format and the script that tests all the algorithms |
+| `results/` | Benchmark results, one folder per algorithm (`json/`, `logs/`, `plots/`): see [results/README.md](results/README.md) |
 | `docs/dependencies.md` | External algorithms: repositories, Docker images, build and run commands |
 | `dependencies.txt`, `scripts/fetch_dependencies.sh` | List of the external repositories and script that clones them |
 
@@ -41,12 +42,13 @@ source run_docker.sh /path/to/dataset    # repo -> /graph-matching-analysis, dat
 ```
 
 The dataset folder can also be set with the `DATASET_DIR` environment variable
-(default: `./dataset`). The container needs the NVIDIA Container Toolkit (`--gpus all`).
+(default: `/mnt/extra24g/frosa/dataset`). The container needs the NVIDIA Container Toolkit (`--gpus all`).
 To work inside the container from VS Code, use `docker-files/devcontainer.json`.
 
 The GPU algorithms use the images `egsm` (EGSM, T-DFS) and `vfgpu_ssh` (VF-GPU, GSI,
 FASTiso), built from the Dockerfiles in the dependencies: see
-[docs/dependencies.md](docs/dependencies.md#docker-images).
+[docs/dependencies.md](docs/dependencies.md#docker-images). Their `docker/run_docker.sh`
+scripts mount this repository (wherever it is) and `DATASET_DIR` in the same way.
 
 ## 3. Test every algorithm
 
@@ -116,14 +118,20 @@ python delete_last_line.py --query_path <output_query_dir>
 
 `utils/generate_query.sh` runs both steps: set `TARGET_PATH` and `QUERY_PATH` at the top of the file first.
 
-## 6. Check the benchmark results
+## 6. Benchmark results
+
+The benchmark scripts of the algorithms (`run_test.py` in `baseline_algorithms/vf3lib/scripts`,
+`baseline_algorithms/EGSM/scripts`, `vfgpu/scripts`) write their results to
+`results/<ALGO>/json` and their logs to `results/<ALGO>/logs`; the analysis notebooks and
+scripts in `vfgpu/scripts` read from there and save the figures in `results/VF-GPU/plots`.
+Set `GMA_RESULTS_DIR` to write somewhere else. Details: [results/README.md](results/README.md).
 
 ```bash
 python baseline_algorithms/cnt_results.py
 ```
 
-It lists the VF3 configurations (JSON files in `JSON_FOLDER`, set at the top of the script)
-that have not completed.
+It lists the VF3 configurations in `results/VF3/json/web_Google` (`JSON_FOLDER`, set at
+the top of the script) that have not completed.
 
 ## Datasets
 
